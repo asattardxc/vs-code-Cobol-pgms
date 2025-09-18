@@ -34,7 +34,8 @@
                               LS-EMP-SALARY,
                               LS-EMP-DEPT.
 
-       MAIN-PARA.
+      *> cobol-lint CL002 001-main-para
+       001-MAIN-PARA.
            PERFORM OPEN-FILE
            PERFORM READ-RECORD
            PERFORM CLOSE-FILE
